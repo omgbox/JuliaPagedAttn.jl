@@ -1,0 +1,28 @@
+# Julia
+Manifest.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# Compiled cache
+/build/
+/deps/
+*.so
+*.dll
+*.dylib
+
+# GPT-2 model weights (large, download separately)
+gpt2_small.safetensors
+gpt2_vocab.json
+gpt2_merges.txt
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
